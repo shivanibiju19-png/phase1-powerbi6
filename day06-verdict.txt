@@ -1,0 +1,5 @@
+                                                                 PIE VS BAR
+
+
+
+Both pie charts and bar charts are important tools for data visualization, each serving a different purpose. A pie chart is best for showing the proportion or percentage distribution of categories within a whole, making it easy to understand overall composition. In contrast, a bar chart is more effective for comparing values across different categories and identifying differences or trends.
